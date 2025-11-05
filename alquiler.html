@@ -17,7 +17,7 @@
 <body>
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
       <div class="container">
-        <a class="navbar-brand" href="#">Inmobiliaria ADL</a>
+        <a class="navbar-brand" href="index.html">Inmobiliaria ADL</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -35,10 +35,10 @@
                 <a class="nav-link active" aria-current="page" href="#">Home</a>
               </li> -->
             <li class="nav-item">
-              <a class="nav-link" href="#">En venta</a>
+              <a class="nav-link" href="venta.html">En venta</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Alquiler</a>
+              <a class="nav-link" href="alquiler.html">Alquiler</a>
             </li>
           </ul>
         </div>
@@ -48,15 +48,21 @@
       <h1 class="text-white">Encuentra tu nueva propiedad</h1>
     </main>
     <div class="container mt-5">
-      <!-- Propiedades en alquiler -->
-      <section id="venta">
-        <h2>Propiedades en alquiler</h2>
+      <section id="alquiler_completa">
+      <h2>Propiedades en alquiler</h2>
+      <div class="row" id="propiedadesAlquilerContenedor"></div>
       </section>
     </div>
-    <!-- Font awesome -->
     <script
       src="https://kit.fontawesome.com/f5bdbb41e0.js"
       crossorigin="anonymous"
     ></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/index.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        pintarPropiedades('propiedadesAlquilerContenedor', propiedadesAlquiler);
+      })
+    </script>
 </body>
 </html>

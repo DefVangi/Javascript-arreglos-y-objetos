@@ -34,7 +34,7 @@ const propiedadesVenta = [
 
     {
         nombre: 'Departamento minimalista',
-        src: '',
+        src: 'https://images.unsplash.com/photo-1750764515068-80d222d974bb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735',
         descripcion: 'Disfruta de la comodidad y la elegancia de este departamento minimalista pero genial',
         ubicacion: '888 Riverside street, Mountpeaks, CA 222666',
         habitaciones: 2,
@@ -80,7 +80,7 @@ const propiedadesAlquiler = [
 
     {
         nombre: 'Comodo Apartamento',
-        src: '',
+        src: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687',
         descripcion: 'Bienvenido a este departamento donde la comodidad reina y nuestro cuerpo tiene la libertad de relajarse.',
         ubicacion: '333 Calm street, Quietville, CA 999333',
         habitaciones: 2,

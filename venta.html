@@ -48,19 +48,23 @@
       <h1 class="text-white">Encuentra tu nueva propiedad</h1>
     </main>
     <div class="container mt-5">
-      <!-- Propiedades en venta -->
-      <section id="venta">
+      <section id="venta_completa">
         <h2>Propiedades en venta</h2>
-        <!-- Card 1 venta -->
-        <a href="#" class="btn btn-dark"
-          >Ver todas las propiedades en alquiler</a
-        >
+        <div class="row" id="propiedadesVentaContenedor">
+          
+        </div>
       </section>
     </div>
-    <!-- Font awesome -->
     <script
       src="https://kit.fontawesome.com/f5bdbb41e0.js"
       crossorigin="anonymous"
     ></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/index.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        pintarPropiedades('propiedadesVentaContenedor', propiedadesVenta)
+      })
+    </script>
 </body>
 </html>

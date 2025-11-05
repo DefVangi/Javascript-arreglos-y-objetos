@@ -31,9 +31,6 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-            <!-- <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li> -->
             <li class="nav-item">
               <a class="nav-link" href="#">En venta</a>
             </li>
@@ -51,7 +48,7 @@
       <!-- Propiedades en venta -->
       <section id="venta">
         <h2>Propiedades en venta</h2>
-        <div class="row id='propiedadesVentaIndex'"></div>
+        <div class="row" id="propiedadesVentaIndex"></div>
         <a href="venta.html" class="btn btn-dark"
           >Ver todas las propiedades en venta</a
         >
@@ -61,10 +58,8 @@
       <section id="alquiler" class="mb-5">
         <h2>Propiedades en alquiler</h2>
         <!-- Card 1 alquiler -->
-        <div class="row">
-        <a href="alquiler.html" class="btn btn-dark"
-          >Ver todas las propiedades en alquiler</a
-        >
+        <div class="row" id="propiedadesAlquilerIndex"></div>
+        <a href="alquiler.html" class="btn btn-dark">Ver todas las propiedades en alquiler</a>
       </section>
     </div>
     <!-- Font awesome -->
@@ -78,5 +73,14 @@
       integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
       crossorigin="anonymous"
     ></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/index.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        pintarPropiedades('propiedadesVentaIndex', propiedadesVenta, 3);
+
+        pintarPropiedades('propiedadesAlquilerIndex', propiedadesAlquiler, 3);
+      }); 
+    </script>
   </body>
 </html>
